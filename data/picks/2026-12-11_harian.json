@@ -1,0 +1,38 @@
+{
+ "kind": "harian",
+ "generated_at": "2026-12-11 09:47",
+ "data_date": "2026-12-11",
+ "valid_for": "2026-12-11",
+ "sell_on": "2026-12-11",
+ "scanned": 132,
+ "harian": [
+  {
+   "symbol": "ICBP",
+   "kind": "harian",
+   "score": 46.6,
+   "grade": "C",
+   "close": 7275.0,
+   "change_pct": 0.0,
+   "entry_low": 7225,
+   "entry_high": 7275,
+   "sl": 7175,
+   "sl_pct": -1.4,
+   "tp1": 7375,
+   "tp1_pct": 1.4,
+   "tp2": 7475,
+   "tp2_pct": 2.7,
+   "rvol": 0.06,
+   "atr_pct": 2.0,
+   "turnover_avg": 31412226750,
+   "reasons": [
+    "Ditutup dekat harga tertinggi hari ini",
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 1,
+   "affordable": true,
+   "cost": 728591,
+   "risk_rp": 12910,
+   "risk_over_budget": false
+  }
+ ]
+}
