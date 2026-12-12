@@ -1,0 +1,65 @@
+{
+ "kind": "harian",
+ "generated_at": "2026-12-12 09:40",
+ "data_date": "2026-12-11",
+ "valid_for": "2026-12-14",
+ "sell_on": "2026-12-14",
+ "scanned": 132,
+ "harian": [
+  {
+   "symbol": "JSMR",
+   "kind": "harian",
+   "score": 49.3,
+   "grade": "C",
+   "close": 2770.0,
+   "change_pct": 0.73,
+   "entry_low": 2740,
+   "entry_high": 2770,
+   "sl": 2710,
+   "sl_pct": -2.2,
+   "tp1": 2830,
+   "tp1_pct": 2.2,
+   "tp2": 2890,
+   "tp2_pct": 4.3,
+   "rvol": 0.71,
+   "atr_pct": 3.3,
+   "turnover_avg": 22505282200,
+   "reasons": [
+    "Ditutup dekat harga tertinggi hari ini",
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 2,
+   "affordable": true,
+   "cost": 554831,
+   "risk_rp": 14216,
+   "risk_over_budget": false
+  },
+  {
+   "symbol": "KLBF",
+   "kind": "harian",
+   "score": 34.5,
+   "grade": "C",
+   "close": 790.0,
+   "change_pct": 1.28,
+   "entry_low": 780,
+   "entry_high": 790,
+   "sl": 775,
+   "sl_pct": -1.9,
+   "tp1": 805,
+   "tp1_pct": 1.9,
+   "tp2": 820,
+   "tp2_pct": 3.8,
+   "rvol": 0.83,
+   "atr_pct": 2.9,
+   "turnover_avg": 25332543650,
+   "reasons": [
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 9,
+   "affordable": true,
+   "cost": 712066,
+   "risk_rp": 16344,
+   "risk_over_budget": false
+  }
+ ]
+}
