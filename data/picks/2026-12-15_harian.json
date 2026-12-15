@@ -1,0 +1,65 @@
+{
+ "kind": "harian",
+ "generated_at": "2026-12-15 13:53",
+ "data_date": "2026-12-15",
+ "valid_for": "2026-12-15",
+ "sell_on": "2026-12-15",
+ "scanned": 132,
+ "harian": [
+  {
+   "symbol": "TLKM",
+   "kind": "harian",
+   "score": 55.9,
+   "grade": "B",
+   "close": 2210.0,
+   "change_pct": 2.79,
+   "entry_low": 2190,
+   "entry_high": 2210,
+   "sl": 2170,
+   "sl_pct": -1.8,
+   "tp1": 2250,
+   "tp1_pct": 1.8,
+   "tp2": 2290,
+   "tp2_pct": 3.6,
+   "rvol": 0.64,
+   "atr_pct": 2.9,
+   "turnover_avg": 316437225150,
+   "reasons": [
+    "Ditutup dekat harga tertinggi hari ini",
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 3,
+   "affordable": true,
+   "cost": 663994,
+   "risk_rp": 14652,
+   "risk_over_budget": false
+  },
+  {
+   "symbol": "AMMN",
+   "kind": "harian",
+   "score": 41.4,
+   "grade": "C",
+   "close": 3710.0,
+   "change_pct": 0.27,
+   "entry_low": 3670,
+   "entry_high": 3720,
+   "sl": 3620,
+   "sl_pct": -2.7,
+   "tp1": 3820,
+   "tp1_pct": 2.7,
+   "tp2": 3920,
+   "tp2_pct": 5.4,
+   "rvol": 0.57,
+   "atr_pct": 4.3,
+   "turnover_avg": 144289986650,
+   "reasons": [
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 2,
+   "affordable": true,
+   "cost": 745116,
+   "risk_rp": 22976,
+   "risk_over_budget": false
+  }
+ ]
+}
