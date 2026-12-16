@@ -1,0 +1,37 @@
+{
+ "kind": "harian",
+ "generated_at": "2026-12-17 02:32",
+ "data_date": "2026-12-15",
+ "valid_for": "2026-12-17",
+ "sell_on": "2026-12-17",
+ "scanned": 132,
+ "harian": [
+  {
+   "symbol": "TLKM",
+   "kind": "harian",
+   "score": 50.7,
+   "grade": "C",
+   "close": 2180.0,
+   "change_pct": 1.4,
+   "entry_low": 2160,
+   "entry_high": 2180,
+   "sl": 2140,
+   "sl_pct": -1.8,
+   "tp1": 2220,
+   "tp1_pct": 1.8,
+   "tp2": 2260,
+   "tp2_pct": 3.7,
+   "rvol": 1.25,
+   "atr_pct": 3.0,
+   "turnover_avg": 327065704850,
+   "reasons": [
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 3,
+   "affordable": true,
+   "cost": 654981,
+   "risk_rp": 14616,
+   "risk_over_budget": false
+  }
+ ]
+}
