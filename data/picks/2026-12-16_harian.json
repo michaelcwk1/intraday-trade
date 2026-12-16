@@ -1,0 +1,38 @@
+{
+ "kind": "harian",
+ "generated_at": "2026-12-16 11:28",
+ "data_date": "2026-12-16",
+ "valid_for": "2026-12-16",
+ "sell_on": "2026-12-16",
+ "scanned": 132,
+ "harian": [
+  {
+   "symbol": "JSMR",
+   "kind": "harian",
+   "score": 40.0,
+   "grade": "C",
+   "close": 2850.0,
+   "change_pct": 0.0,
+   "entry_low": 2820,
+   "entry_high": 2850,
+   "sl": 2790,
+   "sl_pct": -2.1,
+   "tp1": 2910,
+   "tp1_pct": 2.1,
+   "tp2": 2970,
+   "tp2_pct": 4.2,
+   "rvol": 0.15,
+   "atr_pct": 3.0,
+   "turnover_avg": 22713957100,
+   "reasons": [
+    "Ditutup dekat harga tertinggi hari ini",
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 2,
+   "affordable": true,
+   "cost": 570855,
+   "risk_rp": 14280,
+   "risk_over_budget": false
+  }
+ ]
+}
