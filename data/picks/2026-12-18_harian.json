@@ -1,0 +1,66 @@
+{
+ "kind": "harian",
+ "generated_at": "2026-12-17 22:55",
+ "data_date": "2026-12-17",
+ "valid_for": "2026-12-18",
+ "sell_on": "2026-12-18",
+ "scanned": 132,
+ "harian": [
+  {
+   "symbol": "AMMN",
+   "kind": "harian",
+   "score": 51.9,
+   "grade": "C",
+   "close": 3680.0,
+   "change_pct": 3.66,
+   "entry_low": 3640,
+   "entry_high": 3690,
+   "sl": 3590,
+   "sl_pct": -2.7,
+   "tp1": 3790,
+   "tp1_pct": 2.7,
+   "tp2": 3890,
+   "tp2_pct": 5.4,
+   "rvol": 0.74,
+   "atr_pct": 4.3,
+   "turnover_avg": 138886075950,
+   "reasons": [
+    "Ditutup dekat harga tertinggi hari ini",
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 2,
+   "affordable": true,
+   "cost": 739107,
+   "risk_rp": 22952,
+   "risk_over_budget": false
+  },
+  {
+   "symbol": "MBMA",
+   "kind": "harian",
+   "score": 51.2,
+   "grade": "C",
+   "close": 398.0,
+   "change_pct": 4.74,
+   "entry_low": 392,
+   "entry_high": 400,
+   "sl": 388,
+   "sl_pct": -3.0,
+   "tp1": 412,
+   "tp1_pct": 3.0,
+   "tp2": 424,
+   "tp2_pct": 6.0,
+   "rvol": 0.45,
+   "atr_pct": 5.1,
+   "turnover_avg": 66566069350,
+   "reasons": [
+    "Ditutup dekat harga tertinggi hari ini",
+    "Tren pendek naik (di atas MA20)"
+   ],
+   "lots": 18,
+   "affordable": true,
+   "cost": 721080,
+   "risk_rp": 24480,
+   "risk_over_budget": false
+  }
+ ]
+}
