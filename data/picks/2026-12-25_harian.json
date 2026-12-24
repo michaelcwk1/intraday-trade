@@ -1,10 +1,10 @@
 {
  "kind": "harian",
- "generated_at": "2026-12-24 23:40",
+ "generated_at": "2026-12-25 00:14",
  "data_date": "2026-12-23",
  "valid_for": "2026-12-25",
  "sell_on": "2026-12-25",
- "scanned": 131,
+ "scanned": 132,
  "harian": [
   {
    "symbol": "TPIA",
