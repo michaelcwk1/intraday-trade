@@ -1,10 +1,10 @@
 {
  "kind": "harian",
- "generated_at": "2026-12-30 00:27",
+ "generated_at": "2026-12-30 00:56",
  "data_date": "2026-12-28",
  "valid_for": "2026-12-30",
  "sell_on": "2026-12-30",
- "scanned": 131,
+ "scanned": 132,
  "harian": [
   {
    "symbol": "PTRO",
